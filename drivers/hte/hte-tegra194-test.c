@@ -148,7 +148,7 @@ static int tegra_hte_test_probe(struct platform_device *pdev)
 	if (ret) {
 		dev_err(&pdev->dev, "failed to acquire IRQ\n");
 		ret = -ENXIO;
-		goto free_irq;
+		goto free_gpio_in;
 	}
 
 	cnt = of_hte_req_count(hte.pdev);
